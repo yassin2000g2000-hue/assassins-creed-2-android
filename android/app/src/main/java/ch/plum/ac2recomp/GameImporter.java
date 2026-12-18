@@ -120,10 +120,6 @@ final class GameImporter {
                     copy(in, out, d.rel);
                 }
                 n++;
-                if (d.rel.equalsIgnoreCase("AssassinsCreedIIGame.exe")) {
-                    Result bad = checkExe();
-                    if (bad != null) return bad;
-                }
             }
             return finish(n);
         } catch (Exception e) {
@@ -166,9 +162,6 @@ final class GameImporter {
                         n++;
                         if (rel.equalsIgnoreCase("AssassinsCreedIIGame.exe")) {
                             sawExe = true;
-                            Result bad = checkExe();
-                            if (bad != null) return bad;
-                        }
                     }
                 }
             }
