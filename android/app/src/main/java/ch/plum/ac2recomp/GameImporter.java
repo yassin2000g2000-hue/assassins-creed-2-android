@@ -202,3 +202,4 @@ final class GameImporter {
                 o.write(buf, 0, k); done += k; tick(rel);
             }
         }
+    }
